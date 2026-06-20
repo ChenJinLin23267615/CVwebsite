@@ -1,0 +1,11 @@
+Sheet Type,filename
+AnimationSheet,SkyMiMoon_Anim
+EnemySheet,SkyMiMoon_Enemy
+TitleSheet,SkyMiMoon_Title
+,
+EncounterSheet,SkyMiMoon_Encounter
+HallwaySheet,SkyMiMoon_Hallway
+,
+PatternSheet,SkyMiMoon_Pattern
+PatternSheet,SkyMiMoon_Pattern_Singleplayer
+PatternSheet,SkyMiMoon_Pattern_Multiplayer
